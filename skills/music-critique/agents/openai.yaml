@@ -1,0 +1,3 @@
+interface:
+  display_name: "Music Critique"
+  short_description: "Compare musical passages and write a listening-based review"

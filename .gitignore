@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+*.pyc
+*.zip
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.aac
+*.aiff
+*.opus
+.env
+.DS_Store
