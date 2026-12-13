@@ -23,11 +23,11 @@ This installs the version on `main`. Review any suggested package installation. 
 
 **Desktop** — Open the project locally. Select the skill with `$` and send the prompt below. A file path works even if the attachment picker does not offer audio, provided the session can read local files and return sound.
 
-> $music-critique Listen through "recordings/take.wav". Which moment would you replay and why? Tell me if any section was unavailable.
+> $music-critique "recordings/take.wav" Write a review of this piece.
 
 **CLI** — From the project root run `codex`. Paste the next prompt into the interactive session so the shell leaves the dollar sign intact.
 
-> $music-critique Review "recordings/take.wav" from start to finish. Give me one timestamp where your expectation changed. Stop if you cannot hear audio.
+> $music-critique "recordings/take.wav" Write a review of this piece.
 
 ## ChatGPT Work
 
@@ -35,7 +35,7 @@ If available, open **Skills → Add → Upload from your computer**. Review the 
 
 For a trial without installation, attach [SKILL.md](../skills/music-critique/SKILL.md) and the [English](../skills/music-critique/references/origin.en.md) or [Korean](../skills/music-critique/references/origin.ko.md) conversation. In either case use **+** to attach the WAV itself. A local path alone is insufficient in a remote chat. [Audio availability](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt) depends on the model, plan and workspace.
 
-> Use music-critique and its origin conversation to review the attached recording. Listen through the ending. Identify one detail I might miss. If you received only text, say so.
+> Use music-critique to review the attached recording.
 
 ## Compare, save and share in any client
 

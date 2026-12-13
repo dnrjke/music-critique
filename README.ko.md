@@ -36,7 +36,7 @@ $skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music
 ## 잘 아는 곡으로 해보기
 
 ```text
-$music-critique "recordings/take.wav" 끝까지 듣고 평론해 줘. 뒤를 듣고 나서 처음이 다르게 들린 대목이 있다면, 두 구간을 나란히 짚어 줘.
+$music-critique "recordings/take.wav" 이 곡 평론해 줘.
 ```
 
 위 경로를 프로젝트 안의 음원으로 바꾸세요. 음원이 AI 서비스에 전송될 수 있으니 공유 가능한 곡을 사용하세요. 모델이 실제로 소리를 들을 수 있는 세션이 필요합니다.

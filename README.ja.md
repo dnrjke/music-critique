@@ -36,7 +36,7 @@ $skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music
 ## よく知っている曲で試す
 
 ```text
-$music-critique "recordings/take.wav" 最後まで聴いて日本語で批評して。終盤を聴いて冒頭の印象が変わったら、両方の箇所を時間とともに教えて。
+$music-critique "recordings/take.wav" この曲を日本語で批評して。
 ```
 
 導入後、パスをプロジェクト内の音源に置き換えてください。AI サービスと共有できる録音を使ってください。モデルに音声が届く必要があります。

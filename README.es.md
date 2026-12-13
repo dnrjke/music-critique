@@ -36,7 +36,7 @@ La crítica vuelve a buscar esa nota lenta al final. Escucha desde **[5:49](http
 ## Prueba con una pieza que conozcas
 
 ```text
-$music-critique "recordings/take.wav" Escucha la pieza entera y escribe una crítica en español. ¿Hay algo hacia el final que te haga oír el principio de otra manera? Indica los dos pasajes.
+$music-critique "recordings/take.wav" Escribe una crítica de esta pieza en español.
 ```
 
 Tras instalarlo, cambia la ruta por la de un archivo del proyecto. Usa una grabación que puedas compartir con el servicio de IA. El modelo necesita recibir el sonido.

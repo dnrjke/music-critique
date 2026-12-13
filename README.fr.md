@@ -36,7 +36,7 @@ La critique revient à cette note lente à la toute fin. Reprenez à **[5:49](ht
 ## Essayez avec un morceau familier
 
 ```text
-$music-critique "recordings/take.wav" Écoute tout le morceau et écris une critique en français. La fin change-t-elle ta façon d’entendre le début ? Indique les deux passages à réécouter.
+$music-critique "recordings/take.wav" Écris une critique de ce morceau en français.
 ```
 
 Après installation, remplacez le chemin par celui d’un fichier du projet. Choisissez un enregistrement que vous pouvez partager avec le service d’IA. Le modèle doit pouvoir entendre le son.

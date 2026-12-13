@@ -36,7 +36,7 @@ $skill-installer 从 https://github.com/dnrjke/music-critique/tree/main/skills/m
 ## 换一首熟悉的曲子试试
 
 ```text
-$music-critique "recordings/take.wav" 听完整首曲子，写一篇中文乐评。听到后面，有哪一刻让你对开头有了不同的听法？请标出这两段的时间。
+$music-critique "recordings/take.wav" 请用简体中文为这首曲子写一篇乐评。
 ```
 
 安装后，把路径换成项目里的音频文件。请使用可以与 AI 服务分享的录音。模型需要实际听到声音才能写乐评。

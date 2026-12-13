@@ -36,7 +36,7 @@ The review comes back to that slow note at the very end. Play from **[5:49](http
 ## Try a track you know
 
 ```text
-$music-critique "recordings/take.wav" Review the whole recording. Did anything near the end change how you heard the beginning? Give me both passages so I can listen again.
+$music-critique "recordings/take.wav" Write a review of this piece.
 ```
 
 After setup, replace the path with a file in your project. Use music you can share with your AI provider. The session needs to receive sound to write a review.
