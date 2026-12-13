@@ -4,6 +4,14 @@
 
 這個樂評技能適用於能聽到音訊的 Codex 工作階段。它會聽完整首曲子，把相隔很遠的兩段放在一起重聽，告訴你哪幾個瞬間值得回味。
 
+執行 `codex` 後，將下方這行貼到 **Codex CLI 對話框**。
+
+```text
+$skill-installer 從 https://github.com/dnrjke/music-critique/tree/main/skills/music-critique 安裝技能，檢查本機試聽需要的 Python 套件。如有缺少，請建議安裝。
+```
+
+如果看不到該技能，請重新啟動 Codex。 [手動安裝與音訊疑難排解（英文）](docs/setup.md)
+
 ## 用 22 秒聽聽菲利普・葛拉斯的 *Floe*
 
 試著跟著每段開頭緩慢的旋律哼唱。一串急促的音符從上方一路攀升。**快音進來以後，你還能把慢旋律哼到哪裡？**
@@ -31,12 +39,10 @@
 $music-critique "recordings/take.wav" 聽完整首曲子，用繁體中文寫一篇樂評。聽到後面，有哪一刻讓你對開頭有了不同的聽法？請標出這兩段的時間。
 ```
 
-[下載 Codex 技能 ZIP · v0.1.0 Experimental](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip) · [安裝與試聽（英文）](docs/setup.md)
-
 安裝後，把路徑換成專案裡的音訊檔。請使用可以與 AI 服務分享的錄音。模型需要實際聽到聲音才能寫樂評。
 
 [聽感不同？分享兩個時間點和你的感受](https://github.com/dnrjke/music-critique/discussions/1)
 
 ---
 
-[更多樂評](examples/README.md) · [最初的對話](skills/music-critique/references/origin.en.md) · [試聽紀錄](docs/trials.md) · [完整原始碼 ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)
+[更多樂評](examples/README.md) · [最初的對話](skills/music-critique/references/origin.en.md) · [試聽紀錄](docs/trials.md) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)

@@ -4,6 +4,14 @@
 
 音声を聴ける Codex で使う音楽批評スキルです。一曲を通して聴き、離れた二つの箇所を聴き比べて、もう一度聴きたくなる瞬間を紹介します。
 
+`codex` を起動し、**Codex CLI のチャット**に次の一行を貼り付けてください。
+
+```text
+$skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music-critique からスキルをインストールし、ローカル再生に必要な Python パッケージを確認して、不足分のインストールを提案して。
+```
+
+スキルが表示されない場合は Codex を再起動してください。 [手動インストールと再生のヘルプ（英語）](docs/setup.md)
+
 ## フィリップ・グラスの *Floe* を22秒だけ
 
 どちらの箇所でも、ゆっくりした旋律を口ずさんでみてください。その上を細かい音が駆け上がります。**速い音が入ってからも、どこまで歌い続けられますか？**
@@ -31,12 +39,10 @@
 $music-critique "recordings/take.wav" 最後まで聴いて日本語で批評して。終盤を聴いて冒頭の印象が変わったら、両方の箇所を時間とともに教えて。
 ```
 
-[Codex スキル ZIP · v0.1.0 Experimental](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip) · [導入と再生（英語）](docs/setup.md)
-
 導入後、パスをプロジェクト内の音源に置き換えてください。AI サービスと共有できる録音を使ってください。モデルに音声が届く必要があります。
 
 [聴こえ方が違ったら、二つの時刻と感想を共有する](https://github.com/dnrjke/music-critique/discussions/1)
 
 ---
 
-[ほかの批評](examples/README.md) · [きっかけとなった対話](skills/music-critique/references/origin.en.md) · [試聴記録](docs/trials.md) · [全ソース ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)
+[ほかの批評](examples/README.md) · [きっかけとなった対話](skills/music-critique/references/origin.en.md) · [試聴記録](docs/trials.md) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)

@@ -4,6 +4,14 @@
 
 한 곡을 끝까지 듣고, 멀리 떨어진 두 대목을 나란히 들려주듯 풀어 쓰는 Codex용 음악 평론 스킬입니다.
 
+`codex`를 실행한 뒤 **Codex CLI 대화창에 아래 한 줄을 붙여넣으세요.**
+
+```text
+$skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music-critique 에서 스킬을 설치하고 로컬 청취에 필요한 Python 패키지를 확인해 줘. 빠진 게 있으면 설치를 제안해 줘.
+```
+
+스킬이 보이지 않으면 Codex를 다시 여세요. [수동 설치와 오디오 문제 해결(영문)](docs/setup.md)
+
 ## 필립 글래스의 *Floe*에서 22초만 들어보세요
 
 두 구간 모두 느린 선율 위로 빠른 음들이 계단처럼 올라옵니다. 처음부터 느린 쪽을 작게 흥얼거려 보세요. **빠른 음들이 들어온 뒤에도 어디까지 따라 부를 수 있나요?**
@@ -31,14 +39,10 @@
 $music-critique "recordings/take.wav" 끝까지 듣고 평론해 줘. 뒤를 듣고 나서 처음이 다르게 들린 대목이 있다면, 두 구간을 나란히 짚어 줘.
 ```
 
-[Codex 설치용 ZIP · v0.1.0 Experimental](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip) · [설치와 음원 전달 방법(영문)](docs/setup.md)
-
-ZIP을 풀어 `music-critique` 폴더를 `$HOME/.agents/skills/`에 복사하세요. 로컬 음원을 쓰려면 설치한 폴더에서 `python -m pip install -r scripts/requirements.txt`를 실행하고 Codex를 다시 여세요.
-
 위 경로를 프로젝트 안의 음원으로 바꾸세요. 음원이 AI 서비스에 전송될 수 있으니 공유 가능한 곡을 사용하세요. 모델이 실제로 소리를 들을 수 있는 세션이 필요합니다.
 
 [다르게 들렸다면 두 시각과 함께 감상 나누기](https://github.com/dnrjke/music-critique/discussions/1)
 
 ---
 
-[다른 평론](examples/README.md) · [스킬이 시작된 대화](skills/music-critique/references/origin.ko.md) · [시운전 기록](docs/trials.md) · [전체 소스 ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)
+[다른 평론](examples/README.md) · [스킬이 시작된 대화](skills/music-critique/references/origin.ko.md) · [시운전 기록](docs/trials.md) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)

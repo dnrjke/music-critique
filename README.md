@@ -4,6 +4,14 @@
 
 A Codex skill for music reviews. Give it a recording and an audio-capable session. It listens through the piece, replays passages side by side and tells you where to put the needle back.
 
+Paste this line into the **Codex CLI chat** after starting `codex`.
+
+```text
+$skill-installer Install https://github.com/dnrjke/music-critique/tree/main/skills/music-critique and check the local audio helper's Python requirements. Offer to install anything missing.
+```
+
+Restart Codex if the skill doesn’t appear. [Manual install and playback help](docs/setup.md)
+
 ## Try 22 seconds of Philip Glass’s *Floe*
 
 Hum along with the slow line in each clip. A flurry of quick notes climbs over it. **How long can you keep singing the slow part once the fast notes start?**
@@ -31,12 +39,10 @@ The review comes back to that slow note at the very end. Play from **[5:49](http
 $music-critique "recordings/take.wav" Review the whole recording. Did anything near the end change how you heard the beginning? Give me both passages so I can listen again.
 ```
 
-[Download the Codex skill ZIP · v0.1.0 Experimental](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip) · [Setup and playback](docs/setup.md)
-
 After setup, replace the path with a file in your project. Use music you can share with your AI provider. The session needs to receive sound to write a review.
 
 [Heard it differently? Share two timestamps and your take](https://github.com/dnrjke/music-critique/discussions/1)
 
 ---
 
-[More reviews](examples/README.md) · [The conversation behind the skill](skills/music-critique/references/origin.en.md) · [Listening trials](docs/trials.md) · [Full source ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)
+[More reviews](examples/README.md) · [The conversation behind the skill](skills/music-critique/references/origin.en.md) · [Listening trials](docs/trials.md) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)

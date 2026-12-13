@@ -4,6 +4,14 @@
 
 Un skill pour la critique musicale dans Codex. Dans une session capable de recevoir le son, il écoute le morceau en entier, rapproche deux passages et vous dit où reprendre l’écoute.
 
+Lancez `codex`, puis collez cette ligne dans **la conversation de Codex CLI**.
+
+```text
+$skill-installer Installe le skill depuis https://github.com/dnrjke/music-critique/tree/main/skills/music-critique et vérifie les dépendances Python pour l’écoute locale. Propose d’installer celles qui manquent.
+```
+
+Si le skill n’apparaît pas, relancez Codex. [Installation manuelle et aide audio (anglais)](docs/setup.md)
+
 ## Écoutez 22 secondes de *Floe* de Philip Glass
 
 Fredonnez la phrase lente au début de chaque extrait. Des notes rapides montent par petits bonds. **Jusqu’où arrivez-vous à chanter la phrase lente une fois les arpèges lancés ?**
@@ -31,12 +39,10 @@ La critique revient à cette note lente à la toute fin. Reprenez à **[5:49](ht
 $music-critique "recordings/take.wav" Écoute tout le morceau et écris une critique en français. La fin change-t-elle ta façon d’entendre le début ? Indique les deux passages à réécouter.
 ```
 
-[Télécharger le skill Codex (ZIP) · v0.1.0 Experimental](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip) · [Installation et écoute (anglais)](docs/setup.md)
-
 Après installation, remplacez le chemin par celui d’un fichier du projet. Choisissez un enregistrement que vous pouvez partager avec le service d’IA. Le modèle doit pouvoir entendre le son.
 
 [Une autre impression ? Partagez deux repères et votre lecture](https://github.com/dnrjke/music-critique/discussions/1)
 
 ---
 
-[Autres critiques](examples/README.md) · [Dialogue initial](skills/music-critique/references/origin.en.md) · [Essais d’écoute](docs/trials.md) · [Sources ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)
+[Autres critiques](examples/README.md) · [Dialogue initial](skills/music-critique/references/origin.en.md) · [Essais d’écoute](docs/trials.md) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)

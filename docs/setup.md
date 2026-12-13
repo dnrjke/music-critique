@@ -4,11 +4,22 @@ Use a recording you may send to your AI provider. Start with a short WAV you kno
 
 ## Codex desktop and CLI
 
+Start `codex` in your project and paste this into the chat. You can also use it in the desktop app.
+
+```text
+$skill-installer Install https://github.com/dnrjke/music-critique/tree/main/skills/music-critique and check the local audio helper's Python requirements. Offer to install anything missing.
+```
+
+This installs the version on `main`. Review any suggested package installation. If the skill doesn’t appear, restart Codex. Put a recording at `recordings/take.wav` or change the example path below.
+
+<details>
+<summary>Manual installation from a ZIP or a pinned release</summary>
+
 1. Download the [v0.1.0 Experimental skill ZIP](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip). Extract it and copy the `music-critique` folder containing `SKILL.md`. If you downloaded the [full source ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip), look inside `music-critique-main/skills/` for that folder.
 2. Back up any existing copy. Place the folder so that `$HOME/.agents/skills/music-critique/SKILL.md` exists. Alternatively use `.agents/skills/music-critique` in one project. Keep scripts and references together. See [skill discovery](https://developers.openai.com/codex/skills/).
 3. For local playback, open a terminal inside the installed folder. Run `python -m pip install -r scripts/requirements.txt` in the environment used by Codex. Substitute `python3` where appropriate. Restart Codex and put your file at `recordings/take.wav` inside the project.
 
-Alternatively, ask Codex to install the current development version with `$skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music-critique`, then follow step 3.
+</details>
 
 **Desktop** — Open the project locally. Select the skill with `$` and send the prompt below. A file path works even if the attachment picker does not offer audio, provided the session can read local files and return sound.
 
