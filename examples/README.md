@@ -2,6 +2,12 @@
 
 [Six additional trials with timestamps and links](../docs/trials.md)
 
+## A full soundtrack · Philip Glass — Koyaanisqatsi
+
+The [Korean review](koyaanisqatsi.ko.md) follows all eight tracks (1:13:22). Compare [3:17](https://youtu.be/r4WlNj1TTqA?t=197) and [1:12:06](https://youtu.be/r4WlNj1TTqA?t=4326). Both times the organ stops. What do you expect to hear next?
+
+## Three early reviews
+
 Three examples from the original Korean sessions. The two passages below are translated, lightly edited excerpts from AI reviews. Times refer to the recordings used by the listener. Bring your own copy and check what you hear.
 
 ## Laur — Alteregoism

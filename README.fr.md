@@ -33,6 +33,8 @@ La critique revient à cette note lente à la toute fin. Reprenez à **[5:49](ht
 
 </details>
 
+Pour une écoute plus longue, découvrez la [critique en coréen des huit morceaux de *Koyaanisqatsi* de Philip Glass (1 h 13 min 22 s)](examples/koyaanisqatsi.ko.md).
+
 ## Essayez avec un morceau familier
 
 ```text

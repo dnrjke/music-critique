@@ -33,6 +33,8 @@ $skill-installer 从 https://github.com/dnrjke/music-critique/tree/main/skills/m
 
 </details>
 
+长篇乐评示例：[菲利普·格拉斯《Koyaanisqatsi》全 8 首曲目（1 小时 13 分 22 秒，韩文）](examples/koyaanisqatsi.ko.md)
+
 ## 换一首熟悉的曲子试试
 
 ```text

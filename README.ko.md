@@ -33,6 +33,8 @@ $skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music
 
 </details>
 
+장편 음악도 들어봤습니다. [필립 글래스 《Koyaanisqatsi》 8곡 전곡 평론 읽기 (1시간 13분 22초)](examples/koyaanisqatsi.ko.md)
+
 ## 잘 아는 곡으로 해보기
 
 ```text

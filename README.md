@@ -33,6 +33,8 @@ The review comes back to that slow note at the very end. Play from **[5:49](http
 
 </details>
 
+For a longer listen, see the [Korean review of all eight tracks on Philip Glass’s *Koyaanisqatsi* (1:13:22)](examples/koyaanisqatsi.ko.md).
+
 ## Try a track you know
 
 ```text

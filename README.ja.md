@@ -33,6 +33,8 @@ $skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music
 
 </details>
 
+長編の例として、[フィリップ・グラス『Koyaanisqatsi』全8曲のレビュー（1時間13分22秒・韓国語）](examples/koyaanisqatsi.ko.md)をどうぞ。
+
 ## よく知っている曲で試す
 
 ```text

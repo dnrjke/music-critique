@@ -33,6 +33,8 @@ La crítica vuelve a buscar esa nota lenta al final. Escucha desde **[5:49](http
 
 </details>
 
+Para una escucha más larga, lee la [reseña en coreano de las ocho pistas de *Koyaanisqatsi* de Philip Glass (1:13:22)](examples/koyaanisqatsi.ko.md).
+
 ## Prueba con una pieza que conozcas
 
 ```text
