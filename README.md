@@ -2,7 +2,9 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md)
 
-[Six listening trials](docs/trials.md) · [Share your music reviews](docs/discussion.md)
+[Full source ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [Setup by client and playback checks](docs/setup.md) · [Share your music reviews](https://github.com/dnrjke/music-critique/discussions/1)
+
+[Six listening trials](docs/trials.md)
 
 [Example reviews](examples/README.md) · [Original conversation](skills/music-critique/references/origin.en.md)
 

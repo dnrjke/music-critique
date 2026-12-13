@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md)
 
+[完整源码 ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [分平台安装与试听（英文）](docs/setup.md) · [分享乐评](https://github.com/dnrjke/music-critique/discussions/1)
+
 [六次试听记录](docs/trials.md) · [小提琴版乐评](examples/violin.zh-CN.md)
 
 **重听一首熟悉的歌，你会从哪一秒开始？**

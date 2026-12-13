@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md)
 
+[ソース全体の ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [環境別の設定と再生確認（英語）](docs/setup.md) · [批評を共有する](https://github.com/dnrjke/music-critique/discussions/1)
+
 [試聴記録と設定](docs/trials.md) · [結束バンド「ギターと孤独と蒼い惑星」の批評](examples/rock.ja.md)
 
 [レビュー例](examples/README.md)

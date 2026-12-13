@@ -2,7 +2,9 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md)
 
-[장르별 시운전 6편과 추론 설정](docs/trials.md) · [평론 공유 안내](docs/discussion.md)
+[전체 소스 ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [환경별 설치와 청취 확인(영문)](docs/setup.md) · [평론 공유하기](https://github.com/dnrjke/music-critique/discussions/1)
+
+[장르별 시운전 6편과 추론 설정](docs/trials.md)
 
 [평론 예시](examples/README.md)
 
@@ -34,7 +36,13 @@ $skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music
 $music-critique "음악/내 곡.wav" 평론해 줘. 마지막에 처음과 닮은 소리가 들리는데 같이 비교해 줘.
 ```
 
-답변은 채팅으로 받습니다. Markdown 파일이 필요하면 따로 요청하세요.
+전체 소스에서 복사한 뒤 설치 폴더 바로 아래에 `SKILL.md`가 있는지 확인하세요.
+
+데스크톱에서는 프로젝트를 열고, CLI에서는 프로젝트 폴더에서 `codex`를 실행한 뒤 위 요청을 입력하세요. ChatGPT Work에서 **Skills → Add → Upload from your computer**가 보이면 스킬을 검토하고 화면 안내를 따르세요. 이 ZIP의 Work 설치는 미검증입니다. 설치 없이 시도할 때는 위의 문서 두 개와 음원을 **+**로 첨부하세요.
+
+답변은 채팅으로 받습니다. 예를 들어 45초 이상인 곡으로 이렇게 이어가세요.
+
+> 0:10–0:15와 0:35–0:40을 붙여 듣고 두 구절의 끝을 비교해 줘. 각각 4초 앞부터 다시 들어도 같은 인상인지 알려 줘. 평론 전문을 기존 파일을 덮어쓰지 않고 새 Markdown 파일로 저장해 줘. 저장할 수 없으면 복사할 본문을 줘.
 
 ## 이 스킬이 시작된 곳
 

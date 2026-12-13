@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md)
 
+[Sources complètes en ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [Installation et écoute (anglais)](docs/setup.md) · [Partager une critique](https://github.com/dnrjke/music-critique/discussions/1)
+
 [Six essais d’écoute](docs/trials.md) · [Lire la critique de Floe](examples/floe.fr.md)
 
 **À quelle seconde reprendriez-vous un morceau que vous connaissez par cœur ?**
