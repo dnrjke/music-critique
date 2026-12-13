@@ -2,50 +2,41 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md)
 
-[ソース全体の ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [環境別の設定と再生確認（英語）](docs/setup.md) · [批評を共有する](https://github.com/dnrjke/music-critique/discussions/1)
+音声を聴ける Codex で使う音楽批評スキルです。一曲を通して聴き、離れた二つの箇所を聴き比べて、もう一度聴きたくなる瞬間を紹介します。
 
-[試聴記録と設定](docs/trials.md) · [結束バンド「ギターと孤独と蒼い惑星」の批評](examples/rock.ja.md)
+## フィリップ・グラスの *Floe* を22秒だけ
 
-[レビュー例](examples/README.md)
+どちらの箇所でも、ゆっくりした旋律を口ずさんでみてください。その上を細かい音が駆け上がります。**速い音が入ってからも、どこまで歌い続けられますか？**
 
-**聴き慣れた曲に、もう一度聴きたい瞬間を見つけよう。**
+**[▶ 0:24–0:35](https://www.youtube.com/watch?v=P_GF5XS9ImQ&t=24s)**　·　**[▶ 4:11–4:22](https://www.youtube.com/watch?v=P_GF5XS9ImQ&t=251s)**　 各11秒
 
-同じ掛け声が四回。三回目だけ、語尾の音が急に下がる。そのわずかな違いがなぜこんなに気持ちいいのか。曲の中で離れた二つの箇所を聴き比べながら、こうした問いを掘り下げるスキルです。
+*Philip Glass Ensemble · Glassworks · Sony Classical / YouTube · 録音によって時刻は多少異なります。*
 
-## インストールせずに試す
+<details>
+<summary>AI にはどう聴こえたか · フランス語の批評から抜粋して翻訳</summary>
 
-音楽を直接聴けるセッションに、共有する権利のある音源、[スキルの指示](skills/music-critique/SKILL.md)、[対話の英訳](skills/music-critique/references/origin.en.md)を添付します。文書は GitHub の Raw ダウンロードボタンから取得できます。
+> 一度目は、短い上昇音型が始まると、ゆっくりした旋律を見失う。二度目はそのまま歌える。上で同じ音型が繰り返される間に、下の音が変わるのまで聴こえる。今度は低音がすべてをさらっていくまで、4:30ごろまで待つことになる。
+>
+> ここがいちばん好きだ。ほんの数秒、自分がどの速さで聴くかを選べる。
 
-> 添付した指示と対話を参考に、この曲を日本語で批評して。もう一度聴くならどこから？ その前後で音がどう変わるのかも教えて。直接聴けない場合はそう伝えて。
+批評は曲の最後で再びあのゆっくりした音を探します。**[5:49](https://www.youtube.com/watch?v=P_GF5XS9ImQ&t=349s)** から聴いてみてください。5:56で疾走が途切れたとき、次にどんな音を待っていましたか？
 
-この方法は試験的です。ファイルを添付できても、音声がモデルに届かない場合や、特定の箇所を再生し直せない場合があります。
+[フランス語の批評全文と試聴記録](examples/floe.fr.md)
 
-## Codex にインストールする
+</details>
 
-Codex に次のように依頼してください。
-
-```text
-$skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music-critique からインストールして。
-```
-
-手動の場合は [ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) を展開し、中の `skills/music-critique` をフォルダごと `$HOME/.agents/skills/music-critique` にコピーします。既存のスキルがある場合は先にバックアップしてください。
-
-ローカル音源を切り出すには、インストールしたスキルのフォルダで `python -m pip install -r scripts/requirements.txt` を実行します。Codex を再起動し、読み取り可能なファイルを指定してください。
+## よく知っている曲で試す
 
 ```text
-$music-critique "音楽/お気に入り.wav" の最初と最後を聴き比べて、曲全体を批評して。
+$music-critique "recordings/take.wav" 最後まで聴いて日本語で批評して。終盤を聴いて冒頭の印象が変わったら、両方の箇所を時間とともに教えて。
 ```
 
-回答はチャットに表示されます。Markdown ファイルが必要なら保存を依頼してください。
+[Codex スキル ZIP · v0.1.0 Experimental](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip) · [導入と再生（英語）](docs/setup.md)
 
-## 背景と制約
+導入後、パスをプロジェクト内の音源に置き換えてください。AI サービスと共有できる録音を使ってください。モデルに音声が届く必要があります。
 
-[対話](skills/music-critique/references/origin.en.md) の15番と23番は同じ曲の批評です。その間のやり取りを読むと、聴き手の問いが二度目の批評をどう変えたかがわかります。必要な研究メモも収録しています。
+[聴こえ方が違ったら、二つの時刻と感想を共有する](https://github.com/dnrjke/music-critique/discussions/1)
 
-Windows 版 Codex では、ツールからモデルに音声を渡して試聴しました。モデル名だけでは互換性を判断できません。音声の切り出しは1回につき合計23秒までで、出力は16 kHz のモノラルです。定位や高域には制約があります。楽器や反復についての判断は原曲で確かめてください。
+---
 
-変換スクリプト自体は通信しませんが、音声とテキストは AI サービスに送信される場合があります。未公開音源を扱う前にデータの取り扱いを確認してください。音源は同梱していません。
-
-## ライセンス
-
-スキルの指示、コード、試聴ガイド、テスト、設定は [MIT](LICENSE)、対話記録、批評、例、プロジェクト文書は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) です。[適用範囲とクレジット](skills/music-critique/LICENSE.txt)をご確認ください。
+[ほかの批評](examples/README.md) · [きっかけとなった対話](skills/music-critique/references/origin.en.md) · [試聴記録](docs/trials.md) · [全ソース ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)

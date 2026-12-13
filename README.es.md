@@ -2,26 +2,41 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md)
 
-[Código fuente completo en ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [Configuración y reproducción (inglés)](docs/setup.md) · [Comparte tu crítica](https://github.com/dnrjke/music-critique/discussions/1)
+Un skill de crítica musical para sesiones de Codex que pueden escuchar audio. Escucha la pieza entera, compara dos pasajes y te indica dónde volver a escuchar.
 
-[Seis pruebas de escucha](docs/trials.md) · [Ejemplos](examples/README.md)
+## Escucha 22 segundos de *Floe*, de Philip Glass
 
-**Si volvieras a escuchar una canción que conoces de memoria, ¿por dónde empezarías?**
+Tararea la melodía lenta al principio de cada fragmento. Por encima empieza a subir una ráfaga de notas. **¿Hasta dónde consigues seguir tarareando la melodía lenta cuando entran las notas rápidas?**
 
-En una sesión que pueda escuchar música, adjunta una grabación que tengas permiso para compartir, las [instrucciones](skills/music-critique/SKILL.md) y la [conversación original en traducción inglesa](skills/music-critique/references/origin.en.md). Pide una crítica en español siguiendo ambos documentos. Si solo llega la transcripción, el modelo no podrá escuchar la interpretación.
+**[▶ 0:24–0:35](https://www.youtube.com/watch?v=P_GF5XS9ImQ&t=24s)**　·　**[▶ 4:11–4:22](https://www.youtube.com/watch?v=P_GF5XS9ImQ&t=251s)**　 11 segundos cada uno
 
-## Instalación en Codex
+*Philip Glass Ensemble · Glassworks · Sony Classical / YouTube · Los tiempos pueden variar según la grabación.*
+
+<details>
+<summary>Qué oyó la IA · fragmento traducido del francés</summary>
+
+> La primera vez, en cuanto empiezan esas pequeñas subidas, pierdo el hilo de la frase lenta. La segunda puedo seguir cantándola. Hasta oigo cambiar la nota de abajo mientras arriba se repiten las subidas. Esta vez el grave tarda hasta el 4:30 en arrastrarlo todo.
+>
+> Es mi pasaje favorito. Durante unos segundos más puedo elegir a qué velocidad escuchar.
+
+La crítica vuelve a buscar esa nota lenta al final. Escucha desde **[5:49](https://www.youtube.com/watch?v=P_GF5XS9ImQ&t=349s)**. Cuando la carrera se detiene en 5:56, ¿qué sonido esperas oír?
+
+[Leer la crítica completa en francés y las notas de escucha](examples/floe.fr.md)
+
+</details>
+
+## Prueba con una pieza que conozcas
 
 ```text
-$skill-installer https://github.com/dnrjke/music-critique/tree/main/skills/music-critique
+$music-critique "recordings/take.wav" Escucha la pieza entera y escribe una crítica en español. ¿Hay algo hacia el final que te haga oír el principio de otra manera? Indica los dos pasajes.
 ```
 
-También puedes descomprimir el [ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) y copiar `skills/music-critique` en `$HOME/.agents/skills/music-critique`. Para extraer fragmentos locales, ejecuta `python -m pip install -r scripts/requirements.txt` en la carpeta instalada y reinicia Codex. La respuesta aparece en el chat. Pide una copia si quieres guardarla. La conversación de referencia está en coreano e inglés.
+[Descargar el skill para Codex (ZIP) · v0.1.0 Experimental](https://github.com/dnrjke/music-critique/releases/download/v0.1.0/music-critique-skill.zip) · [Instalación y escucha (inglés)](docs/setup.md)
 
-```text
-$music-critique "music/song.flac" Escucha la canción entera y escribe una crítica en español. Compara dos estribillos e indica a qué segundo volverías.
-```
+Tras instalarlo, cambia la ruta por la de un archivo del proyecto. Usa una grabación que puedas compartir con el servicio de IA. El modelo necesita recibir el sonido.
 
-La herramienta local procesa hasta 23 segundos por llamada en mono a 16 kHz. Se pierden detalles espaciales y agudos. No se conecta a internet por sí sola, pero el servicio de IA puede recibir el audio y el texto. Código e instrucciones bajo [MIT](LICENSE). Conversación, críticas y documentación bajo [CC BY 4.0](skills/music-critique/LICENSE.txt).
+[¿Lo oyes de otra manera? Comparte dos momentos y tu impresión](https://github.com/dnrjke/music-critique/discussions/1)
 
-[Ejemplos](examples/README.md)
+---
+
+[Más críticas](examples/README.md) · [Conversación inicial](skills/music-critique/references/origin.en.md) · [Pruebas de escucha](docs/trials.md) · [Código fuente ZIP](https://github.com/dnrjke/music-critique/archive/refs/heads/main.zip) · [MIT / CC BY 4.0](skills/music-critique/LICENSE.txt)
